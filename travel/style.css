@@ -1,0 +1,60 @@
+body {
+text-align: center;
+color: #073763;
+}
+
+
+.contact a {
+text-decoration: none;
+font-weight: 600;
+}
+
+
+.contact a:hover {
+text-decoration: underline;
+}
+
+
+
+
+#site-footer {
+background-color: #222224;
+color: #ffffff;
+padding: 14px 20px;
+text-align: center;
+margin-top: 18px;
+}
+
+
+
+
+.section-title {
+font-size: 24px;
+font-weight: 700;
+}
+
+
+
+
+a.button-like {
+display: inline-block;
+padding: 8px 14px;
+text-decoration: none;
+border: 1px solid #0b6e4f;
+border-radius: 6px;
+}
+
+
+a.button-like:hover {
+background-color: #0b6e4f;
+color: #fff;
+}
+
+
+
+
+@media (min-width: 900px) {
+.place {
+width: 80%;
+}
+}
